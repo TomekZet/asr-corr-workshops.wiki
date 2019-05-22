@@ -1,6 +1,9 @@
 ASR correction workshops at AMU
 ===============================
 
+https://github.com/TomekZet/asr-corr-workshops/wiki
+---------------------------------------------------
+
 ## 1. Resources:
 * [https://gonito.net/challenge/asr-corrections](https://gonito.net/challenge/asr-corrections)
 * [Presentations](https://github.com/TomekZet/asr-corr-workshops/tree/master/presentations)
